@@ -1,90 +1,91 @@
-# 01 — Személyes háttér
+**01 — Személyes háttér**
 
-> **Időtartam:** kb. 1.5–2 óra
-> **Cél:** Megérteni, honnan jött a tag, milyen élmények, tapasztalatok és kapcsolatok formálták. Ez az interjú a "honnan jöttél" kérdésre ad választ.
+**Időtartam:** kb. 1.5–2 óra  
+**Cél:** Megérteni, honnan jött a tag, milyen élmények, tapasztalatok és kapcsolatok formálták. Ez az interjú a "honnan jöttél" kérdésre ad választ.
 
----
+  
 
-## 1. Gyerekkor és család
+**1. Gyerekkor és család**
 
-- Hol nőttél fel? (város, kerület, falu — ha több helyen, sorold fel)
-- Milyen volt a gyerekkorod? Mi jut róla először eszedbe?
-- Kik neveltek? (szülők, nagyszülők, testvérek — kik laktak veletek?)
-- Milyen a kapcsolatod a szüleiddel most?
-- Vannak testvéreid? Hány évesek? Milyen a kapcsolatod velük?
-- Mi volt a családod anyagi helyzete gyerekkorodban? (szűkös, átlagos, kényelmes, gazdag?)
-- Milyen értékeket kaptál otthonról? Mit tartott fontosnak a családod?
-- Volt-e olyan családi hagyomány, rituálé, ami különösen meghatározó volt?
-- Ha egy dolgot vihetnél tovább a gyerekkorodból a kommuna életébe, mi lenne az?
-- Ha egy dolgot biztosan NEM vinnél tovább, mi lenne az?
+- Hol nőttél fel? (város, kerület, falu — ha több helyen, sorold fel) 1-7 éves korom között Brüsszelben laktam a Ixelles környékén ezután hazaköltöztünk Budapestre a kilencedik kerületbe a Bakáts utcába, utána éltünk 10 éves koromba egy fél évet Rómában majd megint visszaköltöztem Budapestre a kilencedik kerület Bakáts utcába.
+- Milyen volt a gyerekkorod? Mi jut róla először eszedbe? Végtelen boldogság, könnyedség, szeretet, izgalmak, nevetés, kreativitás, szárnyaló fantázia. Az én gyerekkorom egy mese volt, folyamatosan izgalmas dolgok törtétek velem, de ha mégse akkor kitaláltam magamnak izgalmas dolgokat. Egy percig se kellett aggódnom semmiért, anyával nagyon jól éreztük magunkat és mindig mindenben támogattak, nem csak anya, hanem az egész család. Igazából szó szerint sztároltak, hogy én vagyok a legokosabb gyerek, a legmagasabb érzelmi intelligenciával és a legtehetségesebb és, hogy én egy olyan zseni vagyok akiből fontos ember lesz. Igazából ebben a szellemiségben neveltek. Mindig mentünk valahova, unokatehókhoz, vagy barátokhoz, nagyon sok ember vett körül aki szeretett. 
+- Kik neveltek? (szülők, nagyszülők, testvérek — kik laktak veletek?) Tulajdonképpen anyukkámmal töltöttem a legtöbb időt, vele is laktam. Nagyim nagyon közel lakott hozzám és vele is nagyon sok időt töltöttem . Apukám is részt vett a nevelésemben, de ő nem lakott velünk és sokkal kevesebbet voltam vele.
+- Milyen a kapcsolatod a szüleiddel most? Anyukámmal nagyon jó kapcsolatom van. Igazából minden nap beszélünk és minden második nap találkozunk, mindent megosztunk egymással folyamatosan számítok az ő támogatására és ő is számít az enyémre. Apukámmal jó kapcsolatom van de nem beszélünk annyira sokat mert Brüsszelben lakik ezért viszonylag kevesebbszer is találkozunk. Gyerekkoromban sokkal több figyelmet meg törődést vártam tőle és mindig konfliktusos volt a viszonyunk és azért van közöttünk most is feszültség, de már sokkal kevesebb elvárásom van felé ezért, könnyebbe tudok vele időt tölteni. Vannak bennünk közös dolgok, ezért könnyen megtaláljuk a közös hangot, de soha nincs szó közöttünk mély érzelmi dolgokról. 
+- Vannak testvéreid? Hány évesek? Milyen a kapcsolatod velük? Van egy féltestvérem apukám oldaláról négy éves és ahhoz képest hogy négy éves nagyon jó kapcsolatunk van. Nyilvánvalóan soha nem éltünk együtt ezért nem olyan mint hogyha édestestvérem lenne, meg a korkülönbség is eléggé nagy közöttünk úgyhogy olyan jó kapcsolatom van vele amennyire egy négy évessel lehet jó kapcsolata az embernek. De remélem, hogy később is fontos szerepet fog betölteni az életemben. 
+- Mi volt a családod anyagi helyzete gyerekkorodban? (szűkös, átlagos, kényelmes, gazdag?)  Igazából nagyon kényelmesen éltünk mivel anyukámnak saját ügyvédi irodája volt Apukám pedig Brüsszelben dolgozot. Tehát úgy fogalmaznék hogy felső középosztályba tartozunk.
+- Milyen értékeket kaptál otthonról? Mit tartott fontosnak a családod? A folyamatos tanulást és intelligenciát. Azt, hogy mindig képezzem magam, mindig olvassak, fogyasszak kultúrát, ismerjem meg az alap műveltségnek tartott dolgokat. Szeretet vegyen körül, és szeressek embereket, legyek felelősségteljes és kötelességtudó. Amit csinálok az igényes és precíz munka legyen bármiről is legyen szó. Minden ember egyenlő a világon és minden embert kezeljen egyenlő tisztelettel és törődéssel. 
+- Volt-e olyan családi hagyomány, rituálé, ami különösen meghatározó volt? Hát nekem nagyon fontos volt hogy kiskoromban nagyon sokat olvastak nekem és ma is megmaradt ez olyan formában hogy  sok könyvet  osztunk meg egymással meg ajánlunk egymásnak. Nagyobb rituáléból ami nagyon értékes volt nekem az a nagypapámnak a szülinapja, amikor minden évben kimentünk és kimegyünk most is minden évben a temetőbe hozzá meg van egy ilyen családi ebéd előtte. 
+- Ha egy dolgot vihetnél tovább a gyerekkorodból a kommuna életébe, mi lenne az? Amit ha vihetnek a kommuna életbe igazából az az intellektuális közösség az hogy fontosnak tartjuk a tanulást a fejlődést. Folyamatosan inspiráljuk egymást a közös tanulásra. és ezt a rutint vinném magammal. Meg a közös kultúra fogyasztást és nevetést. 
+- Ha egy dolgot biztosan NEM vinnél tovább, mi lenne az? Hát talán a folyamatos megfelelési kényszert és önmagamnak meg a saját igényeim alárendelését.
 
----
+  
 
-## 2. Iskola és tanulmányok
+**2. Iskola és tanulmányok**
 
-- Hova jártál általánosba? Milyen élmény volt?
-- Hova jártál középiskolába? Milyen emlékeid vannak?
-- Mit tanultál tovább? (egyetem, OKJ, szakma?)
-- Mi volt a kedvenc tantárgyad / területed? Miért?
-- Mi volt a legnehezebb időszak az iskolában?
-- Volt-e olyan tanár vagy mentor, aki különösen nagy hatással volt rád?
-- Tervezel-e még tanulni a jövőben? Ha igen, mit?
+- Hova jártál általánosba? Milyen élmény volt? Budapesti Fazekas Mihály általános iskola és gimnáziumba jártam általános iskolába. Vegyes élmény volt mert egyrészről azt érzem hogy mindig is magabiztos voltam abban hogy én az osztálynak az élén járok képességeim tekintetében. Annak ellenére hogy ez nem volt ilyen explicit módon kimondva. Ezenkívül mindig voltak barátaim, az iskola vége fele már azért így kicsit azt éreztem hogy a versenyeztetés meg az elit Fazekas  stílusból már kicsit elegem van. De összességében pozitív élmény volt.
+- Hova jártál középiskolába? Milyen emlékeid vannak? A Budapesti Kölcsey Ferenc kéttannyelvű gimnáziumba jártam francia kéttannyelvű szakra.  Itt is nagyon vegyes élményeim voltak mert egyrészt gimnázium elején elképesztő jó baráti társaságom volt és mindig a népszerűbb gyerekek között voltam amit elképesztően élveztem. Amikor azonban bejött a COVID vírus akkor onnantól kezdve egy ilyen törésvonal volt az éb gimis életemben. Nagyon sok minden történt a COVID alatt és visszatérni a gimibe nagyon nehéz volt. Azért volt bonyolult  mert már nem volt annyi barátom az osztályomban. Felbomlott a régi csapat, sokan elmentek az iskolámból. Elkezdtem visszahúzódó lenni, teljesen kivonultam az osztályközösségból és a jegyeim se voltak már annyira jók, de nem azért mert nem tudtam tanulni  csak mert nem érdekelt  már amit tanultam az iskolában. Semmilyen módon nem voltam motivált abban hogy hogy figyeljek az órákra hogy tanuljak. Nem érdekeltek az órák úgyhogy onnantól kezdve egy ilyen nagyon hosszú szenvedés volt suliba járni, aminek végül jó vége lett, mert az érettségi évben elképesztő módon összekaptam magamat. Nagyon sokat tanultam és bebizonyítottam azt hogy még mindig az osztály élén voltam a teljesítményben. Lett egy érettségim ami nagyon jó élmény volt és hatalmas siker volt, annak ellenére hogy a gimnázium vége egyébként egy szenvedés volt mert gyűlöltem bejárni gyűlöltem az osztálytársamat gyűlöltem a tanáraimat és gyűlöltem az órákat.
+- Mit tanultál tovább? (egyetem, OKJ, szakma?) Budapesti Corvinus Egyetemre mentem tovább politika filozófia és közgazdaságtan (PPE) szakon tanulok jelenleg is, angolul. Most még csak alapszakon de jövőre szeretnék mesterre is felvételizni a Corvinus egyetemen.
+- Mi volt a kedvenc tantárgyad / területed? Miért? Gimnáziumba a kedvenc tantárgyam a töri volt valószínűleg apukám miatt mert neki is a kedvenc tantárgya történelem volt és nagyon jó is voltam benne nyertem versenyeket én voltam a kedvence talán azért volt a töri a kedvenc tantárgyam mert abban véltem felfedezni azokat a társadalom és gazdaság tudomány aspektusokat amik engem most az egyetemen is nagyon foglalkoztatnak ezeket a strukturális elemeket amik segítettek megérteni hogy most miért tartott a világ ahol van ami felhívták a figyelmemet bizonyos kérdésekre amik most foglalkoztatnak hogy hogy alakult ki a kapitalista világrendszer miért vannak ilyen nagy egyenlőtlenség a különböző országok között
+- Mi volt a legnehezebb időszak az iskolában? Gimnáziumnak az utolsó két éve és azért mert egyszerűen a hagyományos oktatási rendszer engem nem tudott megfogni más dolgok érdekeltek nem tudtam 6 h-n keresztül az iskolába ülni annak egyébként éreztem hogy nagyon okos vagyok és és szerettem az intellektusa de szerettem mondjuk bizonyos tantárgyakkal foglalkozni de egyszerűen nem nem tudtak ebbe a hagyományos iskolarendszerben nem éreztem ott jól magam
+- Volt-e olyan tanár vagy mentor, aki különösen nagy hatással volt rád? Sajnos nem mindig vártam arra hogy legyen de szerintem ez a hagyományos magyar iskolarendszer valahogy annyira eltávolítja eltávolít minket a tanároktól meg lehet hogy én se kerestem a szociális szorongás miatt nem annyira tudtam tanárokkal kapcsolódni pedig nagyon vágytam hogy legyen egy ilyen mentorom vagy tanárom de valahogy
+- Tervezel-e még tanulni a jövőben? Ha igen, mit? Igen tervezek most tervezek mesterszakra menni politikai közgazdaságtan szeretnék tanulni
 
----
+  
 
-## 3. Mozgalmi háttér
+**3. Mozgalmi háttér**
 
-- Hogyan kerültél a Hasomer Hatzairba? Hány éves voltál?
-- Ki vitt el először? Mi volt az első élményed?
-- Milyen szerepeket töltöttél be a mozgalomban? (chanich, madrich, koordinátor, táborvezető, stb.)
-- Melyik volt a legmeghatározóbb mozgalmi élményed?
-- Voltál-e sábachon, táborban, szemináriumon külföldön? (Izrael, Európa, máshol?)
-- Mi az, amit a mozgalom adott neked, amit máshol nem kaptál volna meg?
-- Milyen a viszonyod most a mozgalommal? Aktív vagy? Mennyire?
-- Ha a mozgalom egy értéket képviselne számodra, mi lenne az?
+- Hogyan kerültél a Hasomer Hatzairba? Hány éves voltál? 16 éves voltam és apukámnak egy kedves barátja Someres alumni  volt és ő ajánlotta nekem hogy hogy nézzem meg a Somert
+- Ki vitt el először? Mi volt az első élményed? Az első élményem az a Markovics Annával és a Bedő Marcival való találkozás volt még bőven a program évad előtt akkor ugye az újra induláskor még nem is nagyon voltak programok úgyhogy velük volt egy ilyen rövid megbeszélés aztán rögtön le invitáltak engem nyáron a Kesztölci képzés hétvégére
+- Milyen szerepeket töltöttél be a mozgalomban? (chanich, madrich, koordinátor, táborvezető, stb.) rogton madrich lettem, utana ros ken, utana mazkir es most forrasteremto
+- Melyik volt a legmeghatározóbb mozgalmi élményed? Szerintem a szeminárium amit Rómában töltöttünk igazából azt határozta meg a mostani szakmai érdeklődési köröm & ami nagyon sokat beszélgettünk a feminizmus a kapitalizmusról és ezeknek a tágabb kapcsolódás és ez ez olyan meghatározó élmény volt hogy emiatt döntöttem el hogy milyen teruleten szeretném tovább folytatni a tanulmányaimat
+- Voltál-e sábachon, táborban, szemináriumon külföldön? (Izrael, Európa, máshol?) igen nagyon sok külföldi szemináriumon voltam voltam Rómában voltam Bulgáriában voltam Izraelben voltam
+- Mi az, amit a mozgalom adott neked, amit máshol nem kaptál volna meg? Hát egyrészt adott egy közösséget egy olyan identitás egy olyan hovatartozás amit se az iskolarendszer se más hobbi vagy bármilyen intézmény nem tudod nekem megadni másrészt olyan skilleket kaptam mint a kommunikáció a vitakultúra a rendszerben való gondolkodás rendszer látás és főleg ami nekem a leg volt az a kommunikáció az önkifejezés fejlődött az artikulált fejlődött a konfliktuskezelés fejlődött az önismeretem is fejlődött ebből kifolyólag
+- Milyen a viszonyod most a mozgalommal? Aktív vagy? Mennyire? Jelenleg jelenleg igen aktív vagyok forrásteremtési munkacsoportnak vagyok a vezetője ugyan közösségi programokra már nem annyira járok viszont továbbra is a háttér munkában támogatom a szervez
+- Ha a mozgalom egy értéket képviselne számodra, mi lenne az? nekem a mozgalom az egyenlőséget kepviselne
 
----
+  
 
-## 4. Barátságok és közösségek
+**4. Barátságok és közösségek**
 
-- Kik a legrégebbi barátaid? Honnan ismeritek egymást?
-- Milyen közösségekhez tartoztál / tartozol a mozgalmon kívül? (sport, művészet, hobbi, vallás)
-- Hogyan barátkozol? Könnyen nyitsz új emberek felé? Vagy inkább lassan, mélyen?
-- Volt-e olyan barátságod, ami véget ért, és amit máig sajnálsz?
-- Hogyan választod ki, hogy kiben bízol meg?
+- Kik a legrégebbi barátaid? Honnan ismeritek egymást? A legrégebbi barátaimat gimnázium első évében ismertem meg farkas karim talán ők a kettő legrégebbi barátaim
+- Milyen közösségekhez tartoztál / tartozol a mozgalmon kívül? (sport, művészet, hobbi, vallás) igazából az egyetlen közösség amihez tartoztam az a gimnáziumi baráti társaságom nagyon sok közösségbe jártam tehát színészkedett meg improvizációs csoportokba jártam sportoltam öt különböző sportot viszont ezek nem összehasonlítható közösségek a somerrel talán amit még közösségnek tudnék mondani az anyukámnak a baráti társasága akikkel elképesztő gyakran találkoztunk gyerekkoromban és folyamatos részei voltak az életemnek
+- Hogyan barátkozol? Könnyen nyitsz új emberek felé? Vagy inkább lassan, mélyen? Hát egyáltalán nem nyitok könnyen új emberek felé igazából évek óta nem szereztem új barátokat amik relevánsak lennének sok ilyen ismerős meg haver viszont ezek nem alakulnak át mély barátság olyan szempontból könnyen barátkozok hogy nyitott vagyok ismeretlen felé meg tök jól el tudok velük beszélgetni még az iskolában is tudok velük időt tölteni viszont ezek nem alakulnak a barátságba
+- Volt-e olyan barátságod, ami véget ért, és amit máig sajnálsz? Igen volt a Markovics Annával aki sokáig a legjobb barátomnak mondtam vele két éve ért véget a barátságunk azután hogy ő otthagyta a szervezeti munkáját és abban én nagyon elárulva éreztem magamat természetesen ennek nagyon sok előzménye volt az előtte lévő években nyilván közrejátszott a Marci val való kapcsolata is és abban hogy én ebben a kapcsolatban a Marcival és Annával is jóba voltam folyamatosan egy ilyen MEDIÁTOR szerepet kellett vállalnom és folyamatosan oldalt választani minden egyes konfliktushelyzetben az annyira kifárasztotta ezt a kapcsolatot hogy amikor elhagyta a szervezetet azt tulajdonképpen egy ilyen Trigger. Volt arra hogy a mi barátságunk az teljesen szét hulljon és ezt a mai napig sajnálom mert nekem nagyon sok értékes emlékem van az Annával és azt hiszem ezek a körülmények amiben a mi barátságunk volt egyszerűen tulelhetetlenek voltak
+- Hogyan választod ki, hogy kiben bízol meg? Hát igazából ez egy nagyon nehéz kérdés mert eddig az idő döntötte el hogy megbízók valakiben szerintem könnyen megbízók emberekben akik akikkel egy ilyen intuitív kapcsolatot érzek hogy intuitív érzem hogy kapcsolódok hozzájuk pl. nekem az egy nagy indikátor hogy milyen családi és társadalmi háttérrel rendelkezik az ember
 
----
+  
 
-## 5. Párkapcsolatok és családalapítás
+**5. Párkapcsolatok és családalapítás**
 
-- Milyen párkapcsolataid voltak? (nem kell részletezni, inkább a mintázatok érdekesek)
-- Jelenleg van-e párkapcsolatod? Ha igen, hogyan kapcsolódik a kommuna tervhez?
-- Szeretnél-e házasodni a jövőben? Ha igen, milyen keretek között? (polgári, vallási, nem fontos?)
-- Szeretnél-e gyereket? Ha igen, hányat és kb. mikor?
+- Milyen párkapcsolataid voltak? (nem kell részletezni, inkább a mintázatok érdekesek) igazából eddig kétfajta párkapcsolatom volt az életembe az egyik az ahol én voltam az üldöző a párkapcsolatba és a párom volt a a futó ahol igazából folyamatosan egy elhagyást félelem és szorongás dolgozott bennem amiben én próbáltam a másikat így megragadni és futni utána és üldözni a szeretetemmel ő pedig szépen lassan folyamatosan egy kicsit távolodott tőlem és ez a dinamika ment folyamatosan hogy én üldözöm ő fut a másik pedig ami pont fordítva volt ahol engem üldöztek és én szerintem Imit az előző párkapcsolatomban a páromat tehát hogy egy szerepcsere történt és és én voltam az aki nem érdekel annyira a kapcsolat aki után futhatnak aki távolodik a másiktól aki önállóbb és ezekben a párkapcsolatokban kicsit kiélveztem azt az önállóságot amit a másik típusban irigy
+- Jelenleg van-e párkapcsolatod? Ha igen, hogyan kapcsolódik a kommuna tervhez? Van párkapcsolatom az első hosszabb és egészségesebb vagy kiegyensúlyozottabb párkapcsolatom és ugyan nagyon sok bizonytalanság övezi ezt a kapcsolatot mert még nagyon fiatalok vagyunk viszont én remélem hogy ez teljes mértékben összeegyeztethető a kommunával. Ő érték alapon is kapcsolódik a kommunához és hosszútávon neki is olyan tervei vannak hogy szeretne beköltözni a kommunába. Azonban jelenleg és a következő mondjuk  10 évben még nem szeretne kommunában élni és ezt még lehetetlennek tartja Ami okozhat súrlódásokat vagy nehézségeket mert alapvetően én annyira ragaszkodok hozzá és annyira elkötelezett vagyok vele szembe hogy én prioeizálni fogom a kapcsolatunkat. Ha ő megy és hogyha egyik nap ki fogja találni hogy ő nem szeretne kommunában lakni és mégis költözzünk el Thaiföldre akkor én megyek vele Thaiföldre szóval egyelőre még nehéz tervezni lehetnek  álmok  és szerint szerintem abszolút a tartozik ő is kommunához habár annyira autonóm és annyira önfejű személy hogy néha ezzel kapcsolatban vannak kétségeim, de összességében a szándék megvan és ő is meg én is vágyunk rá. 
+- Szeretnél-e házasodni a jövőben? Ha igen, milyen keretek között? (polgári, vallási, nem fontos?) szeretnék és egyáltalán nem fontos hogy milyen keretek között
+- Szeretnél-e gyereket? Ha igen, hányat és kb. mikor? Kb. 10 év múlva szeretnék és két gyereket mert kb. 30 evésen szeretnék gyereket
 - Ha lennének gyerekek, hogyan képzeled el a nevelésüket egy kommunában? (közösen? egyéni családi keretek között? vegyesen?)
 
----
+Én annak a mondásnak a híve vagyok hogy egy gyerek felneveléséhez egy egész falu kell tehát én azt gondolom hogy minden közösségi gyereknevelés és minél több ember vesz részt a gyereknevelés és felelősséget a gyerek iránt az annál jobb a gyereknek tehát hogy azt szeretném a családom is benne lenne szeretném hogyha is benne lenne szeretném hogyha a barátaim is benne lennének és szeretném hogyha ez egy hát nem is osztott felelősség hogy minél több ember vállalna felelősséget ezért a gyerekért és egyáltalán nincsenek olyan félelmeim hogy valaki beleszólna abba hogy én hogyan nevelem a gyerekemet szeretném ha beleszólnak szeretném a tanácsot adnál szeretném hogyha programot csinálnak vele úgyhogy így állok ehhez
 
-## 6. Felnőtté válás — fordulópontok
+**6. Felnőtté válás — fordulópontok**
 
-- Mi volt az a pillanat, amikor először érezted magad "felnőttnek"?
-- Melyik életeseményed volt a legnagyobb fordulópont? (költözés, munka, kapcsolat, veszteség?)
-- Mi az, amit másképp csinálnál, ha újrakezdhetnéd az utolsó 5 évet?
-- Mire vagy a legbüszkébb az életedben eddig?
-- Mi volt a legnagyobb kudarcod, és mit tanultál belőle?
+- Mi volt az a pillanat, amikor először érezted magad "felnőttnek"? Szerintem nem volt egy konkrét fordulópont inkább sok pici dolog ami egymásra épült például azok a napok amikor együtt kellett eldöntenem a Lőrinccel hogy mit fogunk magunknak főzni és vásárolni vagy az amikor rájöttem hogyha szeretném hogy holnap tiszta legyen a kedvenc pulóverem akkor nekem kell berakni a mosásba szóval amikor rájöttem hogy most már én vagyok felelős magamért és hogyha én nem csinálok meg dolgokat magamnak akkor senki más nem fogja helyettem ezeket megcsinálni
+- Melyik életeseményed volt a legnagyobb fordulópont? (költözés, munka, kapcsolat, veszteség?) szerintem eddig az egyetem elkezdése volt a legnagyobb fordulópont az életembe
+- Mi az, amit másképp csinálnál, ha újrakezdhetnéd az utolsó 5 évet? Semmi semmit nem csinálnék másképp én teljesen elégedett vagyok magammal is meg azzal is ahol most az életemben tartok
+- Mire vagy a legbüszkébb az életedben eddig? Hát ez lehet hogy egy nagyon elcsépelt dolog de az érettségimre vagyok eddig a legbüszkébb nem is arra hogy milyen eredményekkel érettségiztem hanem arra hogy milyen elkötelezett figyelemmel és felelősséggel kezeltem az egész érettségit és hogy megtudtam mutatni magamnak is meg mindenkinek a környezetembe hogy én képes vagyok nehéz dolgokra annak ellenére hogy amikor rájöttem hogy franciául kell majd matekból érettségiznem akkor azt hittem vagyis azt mondtam mindenkinek hogy okés én meg fogok bukni matekból
+- Mi volt a legnagyobb kudarcod, és mit tanultál belőle? hát a legnagyobb kudarcom talán az volt hogy nem sikerült beilleszkednem az egyetemi közösségbe nem sikerült egy diákszervezet be se elmennem vagy foglalkoznom egyáltalán semmilyen versenyen nem indultam és és azt érzem hogy ennél sokkal többet is ki hozhattam volna az egyetemi életemből és amit tanultam belőle talán az az hogy kicsit jobban kellene magamat lökdösöm hogy kimozduljak a komfort zóna
 
----
+  
 
-## 7. Identitás és önkép
+**7. Identitás és önkép**
 
-- Ha három szóval kellene jellemezned magad, mi lenne az a három szó?
-- Mi az, amit mások gyakran félreértenek benned?
-- Milyen identitásaid vannak, amik fontosak neked? (vallási, nemzeti, etnikai, szexuális, politikai, szakmai?)
-- Van-e ezek között olyan, amit különösen fontosnak tartasz, hogy a kommuna tiszteletben tartson és támogasson?
+- Ha három szóval kellene jellemezned magad, mi lenne az a három szó? Álmodozó intelligens és szeretetteljes
+- Mi az, amit mások gyakran félreértenek benned? Talán az hogy az én gátlásaimat meg szorongása mind át tudom lépni hogyha szükség van rá tehát én nem tartom magamat gyengének én azt érzem hogy van fölöttük kontrollon és amit mások látnak az asszony hogy hogy én ezeket a komfort dolgokat nem szeretném átlépni nem tudom átlépni és tudom hogy képes vagyok rá csak éppen az adott pillanatban nem biztos az ideje
+- Milyen identitásaid vannak, amik fontosak neked? (vallási, nemzeti, etnikai, szexuális, politikai, szakmai?) nekem van egy nagyon erős zsidó identitásom egy magyar identitásom egy szakmai identitásom amit közgazdásznak tudnék mondani van egy anime rajongó identitásom egy feminista identitásom egy someres identitásom egy bulizós zenehallgatós identitásom
+- Van-e ezek között olyan, amit különösen fontosnak tartasz, hogy a kommuna tiszteletben tartson és támogasson? Igazából amíg nem létező szakmai identitásom az amit szeretném hogyha legjobban támogatnának én nekem vannak karrier céljaim és vágyok arra hogy legyen egy karrier utam és erre tudják figyelni és ott lenni benne és koncentrálni és energiát meg időt fektetni bele és és ez a fajta szakmai identitás amire a legjobban vágyom hogy el legyen fogadva
 
----
+  
 
-## 8. Szabad gondolatok
+**8. Szabad gondolatok**
 
-- Van még bármi, amit el szeretnél mondani a hátteredről, és amire nem kérdeztem rá?
-- Hogy érezted magad az interjú alatt?
+- Van még bármi, amit el szeretnél mondani a hátteredről, és amire nem kérdeztem rá? Talán még arról szeretnék beszélni hogy gyerekkoromban anyukámmal folyamatosan mentünk valahova mindig barátoknál voltunk vagy rokonoknál mindig emberekkel töltöttünk időt akár több napot is és volt egy ilyen folyamatos nyüzsgés körülöttem meg emberek akikre lehetett számítani és ez engem nagyon sokat befolyásol hogy miért szeretnék költözni mert látva anyukámat akinek mindig volt kire számítani mindig tele volt emberekkel meg barátokkal ez egy nagyon pozitív élményt adott és inspirált arra hogy nekem is ilyen életem legyen
+
+• Hogy érezted magad az interjú alatt? kellemes volt mindig félek hogy elfelejtek valamit hozzáadni amelyik nagyon fontos lenne de összességében nagyon kellemes volt
