@@ -9,47 +9,47 @@
 
 ## 1. Jelenlegi jövedelem
 
-| Tétel | Összeg (Ft/hó) | Megjegyzés |
-|-------|---------------|------------|
-| Havi nettó főállású jövedelem | *(töltsd ki)* | |
-| Mellékjövedelem (ha van) | | |
-| Rendszeres egyéb bevétel (ösztöndíj, támogatás, bérleti díj, stb.) | | |
-| **ÖSSZES havi nettó** | | |
+| Tétel                                                              | Összeg (Ft/hó) | Megjegyzés |
+| ------------------------------------------------------------------ | -------------- | ---------- |
+| Havi nettó főállású jövedelem                                      | 700000         |            |
+| Mellékjövedelem (ha van)                                           |                |            |
+| Rendszeres egyéb bevétel (ösztöndíj, támogatás, bérleti díj, stb.) |                |            |
+| **ÖSSZES havi nettó**                                              | 700000         |            |
 
-- Mennyire stabil a jövedelmed? (1-10: 1=nagyon bizonytalan, 10=teljesen stabil)
-- Az elmúlt 2 évben nőtt, csökkent, vagy stagnált a jövedelmed?
-- Milyen jövedelem-növekedésre számítasz a következő 3 évben?
+- Mennyire stabil a jövedelmed? (1-10: 1=nagyon bizonytalan, 10=teljesen stabil) 10
+- Az elmúlt 2 évben nőtt, csökkent, vagy stagnált a jövedelmed? Nőtt
+- Milyen jövedelem-növekedésre számítasz a következő 3 évben? 15-20%
 
 ---
 
 ## 2. Megtakarítások és vagyon
 
-| Tétel | Hozzávetőleges összeg (Ft) | Megjegyzés |
-|-------|---------------------------|------------|
-| Bankszámla egyenleg | *(töltsd ki)* | |
-| Tartós befektetés (állampapír, részvény, stb.) | | |
-| Ingatlan (ha van saját) | | |
-| Autó / egyéb nagy értékű tárgy | | |
-| Örökség (várható, ha ismert) | | |
-| **ÖSSZES megtakarítás / vagyon** | | |
+| Tétel                                          | Hozzávetőleges összeg (Ft) | Megjegyzés                |
+| ---------------------------------------------- | -------------------------- | ------------------------- |
+| Bankszámla egyenleg                            | 700000                     |                           |
+| Tartós befektetés (állampapír, részvény, stb.) | 1000000                    | nyugdíj                   |
+| Ingatlan (ha van saját)                        | 0                          |                           |
+| Autó / egyéb nagy értékű tárgy                 | 750000                     | warhammer,airsoft,kártyák |
+| Örökség (várható, ha ismert)                   | 0                          |                           |
+| **ÖSSZES megtakarítás / vagyon**               |                            |                           |
 
-- Van-e olyan megtakarításod, amihez nem nyúlnál a kommuna projekt miatt? (nyugdíj, vésztartalék?)
-- Mennyi a havi megtakarítási rátád? (jövedelem hány %-át teszed félre?)
-- Milyen pénzügyi céljaid vannak a következő 5 évben? (lakás, autó, utazás, vállalkozás?)
+- Van-e olyan megtakarításod, amihez nem nyúlnál a kommuna projekt miatt? (nyugdíj, vésztartalék?) nyugdíj
+- Mennyi a havi megtakarítási rátád? (jövedelem hány %-át teszed félre?) 5%
+- Milyen pénzügyi céljaid vannak a következő 5 évben? (lakás, autó, utazás, vállalkozás?) Jogsi,autó
 
 ---
 
 ## 3. Adósságok és kötelezettségek
 
-| Tétel | Összeg (Ft) | Havi törlesztő | Mikor jár le? |
-|-------|------------|----------------|---------------|
-| Diákhitel | | | |
-| Személyi kölcsön | | | |
-| Hitelkártya-tartozás | | | |
-| Családi / baráti tartozás | | | |
-| Jelzáloghitel | | | |
-| Egyéb | | | |
-| **ÖSSZES** | | | |
+| Tétel                     | Összeg (Ft) | Havi törlesztő | Mikor jár le? |
+| ------------------------- | ----------- | -------------- | ------------- |
+| Diákhitel                 | 0           |                |               |
+| Személyi kölcsön          | 0           |                |               |
+| Hitelkártya-tartozás      | 0           |                |               |
+| Családi / baráti tartozás | 0           |                |               |
+| Jelzáloghitel             | 0           |                |               |
+| Egyéb                     | 0           |                |               |
+| **ÖSSZES**                | 0           |                |               |
 
 - Milyen a hitelképességed? (volt-e már hiteled? van-e munkaviszonyod? van-e kezes?)
 - Tervezel-e hitelt felvenni a közeljövőben? Milyen célra?

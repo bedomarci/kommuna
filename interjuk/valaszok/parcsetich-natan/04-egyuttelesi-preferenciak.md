@@ -8,10 +8,9 @@
 
 ## Lakótér
 
-- Milyen típusú lakóteret preferál (saját szoba / saját lakrész / megosztott tér)?
-- Mekkora privát térre van szüksége?
-- Mennyire fontos a rend és tisztaság, hogyan viszonyul a közös takarításhoz?
-
+- Milyen típusú lakóteret preferál (saját szoba / saját lakrész / megosztott tér)? Saját szoba
+- Mekkora privát térre van szüksége? 15m2
+- Mennyire fontos a rend és tisztaság, hogyan viszonyul a közös takarításhoz? 
 ## Együttélési szokások
 
 - Milyen gyakori közös programokat, étkezéseket tartana ideálisnak?
